@@ -1,0 +1,173 @@
+.login-wrapper {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: 'Arial', sans-serif;
+  color: #333;
+}
+
+.branding {
+  text-align: center;
+
+  .logos {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+
+    .logo {
+      font-size: 2rem;
+      font-weight: bold;
+      color: #d50000;
+    }
+  }
+
+  .promo-img {
+    width: 100%;
+    max-width: 300px;
+    margin: 1rem auto;
+    display: block;
+  }
+
+  .license {
+    font-size: 0.75rem;
+    color: #666;
+    margin-bottom: 0.5rem;
+  }
+
+  .promo-text {
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-transform: uppercase;
+
+    .red {
+      color: #d50000;
+    }
+
+    .blue {
+      color: #007bff;
+    }
+  }
+}
+
+.login-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 2rem;
+  margin-top: 2rem;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+
+  h3 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+  }
+
+  label {
+    display: block;
+    margin-bottom: 0.25rem;
+    font-weight: bold;
+  }
+
+  input {
+    width: 100%;
+    padding: 0.5rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+
+  .password-field {
+    position: relative;
+
+    .eye-icon {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      cursor: pointer;
+    }
+  }
+
+  .recover {
+    display: block;
+    text-align: left;
+    color: #d50000;
+    font-weight: bold;
+    text-decoration: none;
+    margin-bottom: 1.5rem;
+  }
+
+  .login-btn {
+    width: 100%;
+    padding: 0.75rem;
+    background-color: #d50000;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+
+    &:hover {
+
+      background-color: #b71c1c;
+    }
+  }
+
+  .register {
+    text-align: center;
+    margin-top: 1rem;
+
+    .register-link {
+      color: #d50000;
+      font-weight: bold;
+      text-decoration: none;
+    }
+  }
+  @media screen and (max-width: 480px) {
+  .login-wrapper {
+    padding: 1rem;
+
+    .branding {
+      .logos {
+        flex-direction: column;
+        gap: 0.5rem;
+
+        .logo {
+          font-size: 1.5rem;
+        }
+      }
+
+      .promo-img {
+        max-width: 100%;
+      }
+
+      .promo-text {
+        font-size: 1rem;
+      }
+    }
+
+    .login-card {
+      padding: 1rem;
+
+      h3 {
+        font-size: 1.2rem;
+      }
+
+      input {
+        font-size: 0.9rem;
+      }
+
+      .login-btn {
+        font-size: 0.9rem;
+        padding: 0.5rem;
+      }
+
+      .register {
+        font-size: 0.85rem;
+      }
+    }
+  }
+}
+
+}
